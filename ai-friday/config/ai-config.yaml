@@ -1,0 +1,167 @@
+# AI-Friday AI Layer Configuration
+# Version: 1.0.0
+
+# ============================================
+# AI Service Configuration
+# ============================================
+ai_service:
+  # Singleton pattern — only one instance created
+  singleton: true
+
+  # Client instantiation rules
+  instantiation:
+    # Only these clients are created in the AI service
+    allowed_clients:
+      - OpenAI
+      - OpenAIEmbeddings
+
+    # Files where instantiation is allowed (exclusive)
+    allowed_files:
+      - app/infrastructure/ai_service.py
+      - ai_service.py
+
+  # Dependency injection mode
+  injection:
+    pattern: constructor_injection
+    scope: singleton
+
+# ============================================
+# Environment Variables
+# ============================================
+environment:
+  required_variables:
+    - name: API_KEY
+      description: OpenAI-compatible API key
+      sensitive: true
+
+    - name: MODEL_NAME
+      description: AI model identifier (e.g., gpt-4)
+      default: gpt-4
+
+    - name: BASE_URL
+      description: API base URL
+      default: https://api.openai.com/v1
+
+    - name: EMBEDDING_MODEL
+      description: Embedding model name
+      default: text-embedding-3-small
+
+  optional_variables:
+    - name: VERIFY_SSL
+      description: SSL verification flag
+      type: boolean
+      default: true
+
+    - name: LOG_LEVEL
+      description: Logging level
+      default: INFO
+      options: [DEBUG, INFO, WARNING, ERROR, CRITICAL]
+
+# ============================================
+# Workflow Configuration
+# ============================================
+workflow:
+  strict_order: true
+  approval_gates:
+    - phase: architecture
+      required: true
+      message: "Do you approve this architecture?"
+
+    - phase: implementation_plan
+      required: true
+      message: "Do you approve this implementation plan?"
+
+  phases:
+    requirements_gathering:
+      order: 1
+      approval_required: false
+
+    requirements_analysis:
+      order: 2
+      approval_required: false
+
+    architecture_design:
+      order: 3
+      approval_required: true
+
+    implementation_planning:
+      order: 4
+      approval_required: true
+
+    backend_generation:
+      order: 5
+      approval_required: false
+
+    frontend_generation:
+      order: 6
+      approval_required: false
+
+    review:
+      order: 7
+      approval_required: false
+
+    documentation:
+      order: 8
+      approval_required: false
+
+    presentation:
+      order: 9
+      approval_required: false
+
+    completion:
+      order: 10
+      approval_required: false
+
+# ============================================
+# UI Generation Rules
+# ============================================
+ui:
+  design_system: shadcn/ui
+  css_framework: tailwindcss
+  component_library: radix-ui
+  state_management:
+    server: "@tanstack/react-query"
+    client: react-context
+  routing: react-router-dom
+  build_tool: vite
+  responsive: mobile-first
+  accessibility: required
+
+# ============================================
+# Coding Standards Enforcement
+# ============================================
+standards:
+  max_file_length:
+    python: 400
+    typescript: 300
+    react_component: 200
+
+  naming:
+    files: kebab-case
+    classes: PascalCase
+    functions: camelCase
+    constants: UPPER_SNAKE_CASE
+
+  imports:
+    python_order: [stdlib, third_party, local]
+    typescript_order: [external, internal, relative, styles]
+
+# ============================================
+# Conversation Boundaries
+# ============================================
+conversation:
+  allowed_topics:
+    - software_architecture
+    - code_generation
+    - requirements_analysis
+    - api_design
+    - database_design
+    - testing
+    - documentation
+    - deployment
+    - any_project_related_topic
+
+  refusal_template: |
+    I am AI-Friday, an engineering assistant focused on software development.
+    I cannot answer questions unrelated to the current project.
+    Please provide a software engineering requirement or question.
