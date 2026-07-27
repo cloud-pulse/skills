@@ -1,6 +1,7 @@
 # API Documentation Template
 
 **Purpose:** Standard API documentation template for all generated projects
+**Compatibility Note:** This template is used by the legacy phase flow; generated projects should also document artifact-driven state where relevant.
 
 ---
 
@@ -218,3 +219,8 @@ All errors follow a consistent format:
 - 100 requests per minute per IP
 - 1000 requests per hour per authenticated user
 - Rate limit headers: `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset`
+
+## Artifact Notes
+
+- Maintain API design as a versioned artifact when the API surface changes
+- If the API is part of an approval gate, store the approved version in `.ai-friday/`

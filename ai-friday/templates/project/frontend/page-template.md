@@ -2,6 +2,7 @@
 
 **Purpose:** Standard template for page-level components  
 **Pattern:** Feature-first organization with React Router
+**Compatibility Note:** Generated pages should be aligned to approved artifacts and versioned project state.
 
 ---
 
@@ -128,3 +129,9 @@ Every page must handle all four states:
 {Feature}DetailPage.tsx    → Single item detail page
 {Feature}NewPage.tsx       → Create new item page
 {Feature}EditPage.tsx      → Edit existing item page
+
+---
+
+## Artifact Alignment
+
+Page structure should mirror the latest approved requirements, architecture, and implementation-plan artifacts.

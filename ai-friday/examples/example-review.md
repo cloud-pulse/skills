@@ -2,11 +2,27 @@
 
 **Purpose:** Example output of Phase 7 (Review)  
 **Scenario:** Reviewing a generated Task Manager application
+**Compatibility Note:** This example predates the artifact-first command model. The canonical output should also update `.ai-friday/status.json` and `.ai-friday/changelog.md`.
 
 ---
 
 ```markdown
 ## Review Report
+
+---
+artifact: review
+version: 1
+status: draft
+created_by: AI-Friday
+created_at: 2026-07-27 00:00:00 UTC
+depends_on:
+	- architecture.v1.md
+	- implementation-plan.v1.md
+supersedes: []
+git_commit: null
+approved_by: null
+approval_date: null
+---
 
 ### Summary
 **Result:** PASS (with minor fixes)  
@@ -85,3 +101,5 @@
 - Always check ALL 15 sections of the review checklist
 - Be honest about issues — don't skip or under-report
 - Critical issues block progression to documentation
+- Review artifacts should be versioned and recorded in `.ai-friday/review.v1.md`
+- If architecture issues are found, return to the architecture workflow module; if code issues are found, fix and re-review

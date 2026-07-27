@@ -2,11 +2,26 @@
 
 **Purpose:** Example output of Phase 9 (Presentation)  
 **Scenario:** Task Manager application stakeholder presentation
+**Compatibility Note:** This example predates the command/workflow model. The canonical output should be derived from versioned project artifacts.
 
 ---
 
 ```markdown
 # Task Manager — Project Presentation
+
+---
+artifact: presentation
+version: 1
+status: draft
+created_by: AI-Friday
+created_at: 2026-07-27 00:00:00 UTC
+depends_on:
+  - documentation.v1.md
+supersedes: []
+git_commit: null
+approved_by: null
+approval_date: null
+---
 
 ---
 
@@ -66,6 +81,8 @@ An AI-powered task manager that learns from team patterns and provides intellige
 ```
 
 *Speaker Notes: Emphasize the dependency direction — inner layers have no knowledge of outer layers.*
+
+*Artifact Notes: This presentation should align with the latest approved architecture artifact and project state in `.ai-friday/`.*
 
 ---
 
@@ -141,3 +158,5 @@ An AI-powered task manager that learns from team patterns and provides intellige
 - Presentation should be convertible to PowerPoint via pandoc:
   ```bash
   pandoc presentation.md -o presentation.pptx
+
+- Preserve artifact history by creating `presentation.v2.md` rather than overwriting approved versions

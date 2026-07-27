@@ -2,6 +2,7 @@
 
 **Purpose:** Standard project scaffolding for frontend applications  
 **Tech Stack:** Vite, React 18+, TypeScript 5+, TailwindCSS, shadcn/ui
+**Compatibility Note:** Generated projects should maintain the artifact store in `.ai-friday/`.
 
 ---
 
@@ -52,6 +53,7 @@ frontend/
 │   └── vite-env.d.ts    # Vite type declarations
 │
 ├── .env.example         # Environment variable template
+├── .ai-friday/          # Versioned workflow artifacts and state
 ├── index.html           # HTML entry point
 ├── package.json         # Dependencies
 ├── tsconfig.json        # TypeScript config
@@ -133,6 +135,12 @@ VITE_API_BASE_URL=http://localhost:8000/api/v1
 VITE_APP_NAME=MyApp
 VITE_APP_VERSION=1.0.0
 ```
+
+---
+
+## Artifact Workflow
+
+Frontend work should be derived from approved artifacts and recorded as versioned outputs when the workflow requires it.
 
 ---
 

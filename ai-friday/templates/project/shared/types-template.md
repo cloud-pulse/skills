@@ -2,6 +2,7 @@
 
 **Purpose:** Standard templates for shared types between frontend and backend  
 **Pattern:** Shared schema definitions for API contracts
+**Compatibility Note:** Shared types should reflect versioned artifact contracts and project state when applicable.
 
 ---
 
@@ -169,3 +170,10 @@ class UserRole(str, Enum):
 class PaginationDefaults:
     PAGE_SIZE = 20
     MAX_PAGE_SIZE = 100
+
+---
+
+## Artifact Contract Notes
+
+- Keep shared types synchronized with approved API and data model artifacts
+- Version shared contracts when the API changes

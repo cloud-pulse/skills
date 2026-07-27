@@ -2,6 +2,7 @@
 
 **Purpose:** Standard templates for all Pydantic models  
 **Pattern:** Separation of request models, response models, and domain entities
+**Compatibility Note:** This template remains valid under the artifact-first model; generated artifacts should include metadata when approval is required.
 
 ---
 
@@ -155,3 +156,4 @@ class Money(BaseModel):
 | No sensitive data | Never expose passwords, tokens, or secrets in responses |
 | Immutable value objects | Value objects are frozen (no mutation after creation) |
 | Domain logic in entities | Business logic lives on domain entities, not services |
+| Artifact metadata | Versioned artifacts should carry metadata blocks when applicable |

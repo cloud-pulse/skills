@@ -2,6 +2,7 @@
 
 **Purpose:** Standard template for all application services  
 **Pattern:** Clean Architecture service layer with dependency injection
+**Compatibility Note:** Services should be generated from versioned artifacts and not from conversation memory.
 
 ---
 
@@ -159,3 +160,4 @@ async def get_user_service(
 | Error handling | Services raise domain exceptions (handled by middleware) |
 | AI isolation | AI service is always injected, never instantiated |
 | Single responsibility | One service = one aggregate/domain concept |
+| Artifact-driven | Inputs and outputs should map to approved artifacts |

@@ -2,6 +2,7 @@
 
 **Purpose:** Standard project scaffolding for FastAPI backend applications  
 **Tech Stack:** Python 3.11+, FastAPI, Pydantic v2, Uvicorn
+**Compatibility Note:** Generated projects should keep workflow state in `.ai-friday/` and not rely on chat history.
 
 ---
 
@@ -64,6 +65,12 @@ backend/
 ├── requirements.txt
 └── Dockerfile
 ```
+
+---
+
+## Artifact Store
+
+Versioned workflow artifacts and status files live in `.ai-friday/` in the project root.
 
 ---
 
@@ -190,6 +197,12 @@ pytest>=8.0.0,<9.0.0
 pytest-asyncio>=0.23.0,<1.0.0
 httpx>=0.26.0,<1.0.0  # for TestClient
 ```
+
+---
+
+## Workflow Compatibility
+
+This template aligns with the artifact-first operating model: backend work should be driven by approved artifacts, with versioned outputs recorded in `.ai-friday/`.
 
 ---
 

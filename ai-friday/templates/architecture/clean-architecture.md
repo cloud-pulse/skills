@@ -2,6 +2,7 @@
 
 **Purpose:** Standard Clean Architecture layering for all generated projects  
 **Pattern:** Domain → Application → Infrastructure → Presentation
+**Compatibility Note:** This template is used by the legacy phase docs, but the canonical model is artifact-first and command-driven.
 
 ---
 
@@ -107,4 +108,5 @@ Presentation → Application only
 - [ ] Business logic is NOT in the presentation layer
 - [ ] Domain entities are NOT exposed directly as API responses (use DTOs)
 - [ ] Framework details (FastAPI, SQLAlchemy) stay in infrastructure
+- [ ] Approved artifact versions are preserved in `.ai-friday/`
 

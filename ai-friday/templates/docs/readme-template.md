@@ -1,6 +1,7 @@
 # README Template
 
 **Purpose:** Standard README template for all generated projects
+**Compatibility Note:** This template is compatible with the legacy phase flow, but generated projects should reflect the artifact-first operating model.
 
 ---
 
@@ -110,6 +111,7 @@ npm run dev
 │   └── config/         # Shared configuration
 │
 ├── docs/               # Documentation
+├── .ai-friday/         # Versioned workflow artifacts and project state
 ├── generated/          # Generated artifacts
 └── README.md
 ```
@@ -154,6 +156,10 @@ Once the backend is running, visit:
 ## Deployment
 
 {Deployment instructions — Docker, cloud platform, etc.}
+
+## Artifact Workflow
+
+The project uses `.ai-friday/` as the source of truth for versioned artifacts, approvals, and workflow state.
 
 ## License
 

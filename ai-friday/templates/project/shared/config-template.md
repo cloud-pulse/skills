@@ -2,6 +2,7 @@
 
 **Purpose:** Standard configuration management templates  
 **Pattern:** Environment-driven configuration with validation
+**Compatibility Note:** Configuration is separate from artifact state. Project state lives in `.ai-friday/`.
 
 ---
 
@@ -34,6 +35,16 @@ VERIFY_SSL=true
 SECRET_KEY=your-secret-key-at-least-32-chars-long
 ACCESS_TOKEN_EXPIRE_MINUTES=30
 ```
+
+---
+
+## Artifact State
+
+The following files are part of the project workflow state, not environment configuration:
+
+- `.ai-friday/project.json`
+- `.ai-friday/status.json`
+- `.ai-friday/changelog.md`
 
 ---
 

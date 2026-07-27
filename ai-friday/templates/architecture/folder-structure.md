@@ -2,6 +2,7 @@
 
 **Purpose:** Determine the correct folder structure based on project size and type  
 **Pattern:** Scale-based structure selection
+**Compatibility Note:** Generated projects also need a `.ai-friday/` artifact store for versioned workflow state.
 
 ---
 
@@ -135,6 +136,7 @@ project-root/
 ├── backend/           # FastAPI + Python application
 ├── shared/            # Shared types, constants
 ├── docs/              # Documentation
+├── .ai-friday/        # Versioned project artifacts and state
 ├── generated/         # AI-generated artifacts
 ├── prompts/           # Project-specific prompts
 ├── templates/         # Project-specific templates

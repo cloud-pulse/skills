@@ -2,6 +2,7 @@
 
 **Purpose:** Standard template for all React components  
 **Pattern:** Composition over inheritance, clean separation of concerns
+**Compatibility Note:** Generated frontend components should be derived from approved artifacts and versioned when the workflow requires it.
 
 ---
 
@@ -336,4 +337,5 @@ export function Form<T extends FieldValues>({
 | Performance | Memoize when re-renders are expensive |
 | Imports | External first, internal second, styles last |
 | Exports | Named exports only (no default exports) |
+| Artifact alignment | Component behavior should match the latest approved UI artifact |
 

@@ -2,15 +2,30 @@
 
 **Purpose:** Example output of Phase 3 (Architecture Design)  
 **Scenario:** Building a "Task Manager" application
+**Compatibility Note:** This example predates the command/workflow model. The canonical operating model is artifact-first and versioned.
 
 ---
 
 ```markdown
 # Task Manager — Architecture Design
 
+---
+artifact: architecture
+version: 1
+status: draft
+created_by: AI-Friday
+created_at: 2026-07-27 00:00:00 UTC
+depends_on:
+    - requirements.v1.md
+supersedes: []
+git_commit: null
+approved_by: null
+approval_date: null
+---
+
 ## System Overview
 
-Task Manager is a web application that allows users to create, manage, and track tasks. It uses Clean Architecture with a React frontend and FastAPI backend, with AI-powered task suggestions.
+Task Manager is a web application that allows users to create, manage, and track tasks. It uses Clean Architecture with a React frontend and FastAPI backend, with AI-powered task suggestions. The architecture artifact should be stored in `.ai-friday/architecture.v1.md` and promoted to a new version when revised.
 
 ```
 ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
@@ -82,6 +97,7 @@ task-manager/
 - **Singleton:** `app/infrastructure/ai_service.py`
 - **Injection:** TaskService receives AIService via constructor
 - **Usage:** AI-powered task suggestions, priority estimation
+- **Artifact Source:** Requirements and architecture state are read from `.ai-friday/`
 
 ## Design Decisions
 
@@ -100,3 +116,4 @@ task-manager/
 - This is an EXAMPLE — actual architecture depends on project requirements
 - Always adapt the tech choices to the specific project needs
 - The AI layer isolation pattern must always be maintained
+- Preserve version history by creating `architecture.v2.md`, `architecture.v3.md`, and so on instead of overwriting approved artifacts
