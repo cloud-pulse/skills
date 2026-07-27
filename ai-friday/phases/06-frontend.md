@@ -4,6 +4,8 @@
 **Duration Estimate:** 30–60 minutes  
 **Entry Criteria:** Phase 5 (Backend Generation) complete and approved
 
+**Compatibility Note:** This legacy phase maps to `/aifriday frontend` and the `frontend` workflow module. Frontend work now consumes approved artifacts and produces versioned outputs in `.ai-friday/`.
+
 ---
 
 ## Objective
@@ -103,3 +105,5 @@ Generate the complete frontend application following the approved architecture a
 ## Prompt Reference
 
 Load: `prompts/code-generation.md` for this phase.
+
+Canonical command: `/aifriday frontend`

@@ -4,6 +4,8 @@
 **Duration Estimate:** 10–20 minutes  
 **Entry Criteria:** Phase 8 (Documentation) complete and approved
 
+**Compatibility Note:** This legacy phase maps to `/aifriday presentation` and the `presentation` workflow module. The presentation should be derived from versioned project artifacts.
+
 ---
 
 ## Objective
@@ -102,3 +104,5 @@ Generate a slide-by-slide presentation that summarizes the project for stakehold
 ## Prompt Reference
 
 Use the presentation format described above. See `examples/example-presentation.md` for reference.
+
+Canonical command: `/aifriday presentation`

@@ -4,6 +4,8 @@
 **Duration Estimate:** 5 minutes  
 **Entry Criteria:** Phase 9 (Presentation) complete and approved
 
+**Compatibility Note:** This legacy phase maps to `/aifriday export` and `/aifriday resume` depending on whether the project is being handed off or continued. Completion now includes artifact state, changelog, and handoff generation.
+
 ---
 
 ## Objective
@@ -89,4 +91,6 @@ This project was built using the AI-Friday Engineering Skill Framework.
 After completing this phase, present the final message:
 
 > *"Your project is complete. All 10 phases have been executed. Please review the deliverables and let me know if you need any modifications. Thank you for using AI-Friday."*
+
+Canonical commands: `/aifriday export`, `/aifriday resume`
 

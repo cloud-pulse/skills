@@ -4,6 +4,8 @@
 **Duration Estimate:** 20–40 minutes  
 **Entry Criteria:** Phase 2 (Requirements Analysis) complete, all requirements clarified
 
+**Compatibility Note:** This legacy phase maps to `/aifriday architecture` and the `architecture` workflow module. Architecture is still an approval-gated artifact, but it is now versioned and stored in `.ai-friday/`.
+
 ---
 
 ## Objective
@@ -131,3 +133,5 @@ This phase has an **approval gate**. The user MUST explicitly approve before pro
 ## Prompt Reference
 
 Load: `prompts/architecture-generation.md` for this phase.
+
+Canonical command: `/aifriday architecture`

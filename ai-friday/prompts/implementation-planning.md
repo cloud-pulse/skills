@@ -4,6 +4,8 @@
 **When to use:** After architecture is approved  
 **Purpose:** Create a detailed step-by-step implementation plan
 
+**Compatibility Note:** This prompt supports the legacy phase flow. The canonical workflow is artifact-first and records the plan as a versioned artifact.
+
 ---
 
 ## Prompt

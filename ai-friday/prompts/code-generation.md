@@ -4,6 +4,8 @@
 **When to use:** After implementation plan is approved  
 **Purpose:** Generate production-grade code following the approved architecture
 
+**Compatibility Note:** This prompt supports the legacy phase flow. The canonical workflow is artifact-first and should use approved artifacts as inputs.
+
 ---
 
 ## Prompt

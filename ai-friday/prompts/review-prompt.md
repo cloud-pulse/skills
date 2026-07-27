@@ -4,6 +4,8 @@
 **When to use:** After all code has been generated  
 **Purpose:** Systematic review of all deliverables against standards
 
+**Compatibility Note:** This prompt supports the legacy phase flow. The canonical workflow is artifact-first and the review report should be versioned.
+
 ---
 
 ## Prompt

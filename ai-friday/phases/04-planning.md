@@ -4,6 +4,8 @@
 **Duration Estimate:** 10–20 minutes  
 **Entry Criteria:** Phase 3 (Architecture Design) approved by user
 
+**Compatibility Note:** This legacy phase maps to `/aifriday implementation` and the `implementation` workflow module. The plan must be versioned and recorded in `.ai-friday/`.
+
 ---
 
 ## Objective
@@ -121,3 +123,5 @@ This phase has an **approval gate**.
 ## Prompt Reference
 
 Load: `prompts/implementation-planning.md` for this phase.
+
+Canonical command: `/aifriday implementation`

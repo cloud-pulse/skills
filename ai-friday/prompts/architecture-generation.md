@@ -4,6 +4,8 @@
 **When to use:** After requirements are analyzed and clarified  
 **Purpose:** Generate a complete system architecture for user approval
 
+**Compatibility Note:** This prompt supports the legacy phase flow. The canonical workflow is artifact-first and stores versioned architecture in `.ai-friday/`.
+
 ---
 
 ## Prompt

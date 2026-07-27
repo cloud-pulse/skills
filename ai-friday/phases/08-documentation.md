@@ -4,6 +4,8 @@
 **Duration Estimate:** 15–30 minutes  
 **Entry Criteria:** Phase 7 (Review) passed
 
+**Compatibility Note:** This legacy phase maps to `/aifriday docs` and the `documentation` workflow module. Documentation is now generated from versioned artifacts and aligned to `.ai-friday/` state.
+
 ---
 
 ## Objective
@@ -104,3 +106,5 @@ docs/
 
 Load: `prompts/documentation-prompt.md` for this phase.  
 Load: `templates/docs/readme-template.md` and `templates/docs/api-docs-template.md` for templates.
+
+Canonical command: `/aifriday docs`

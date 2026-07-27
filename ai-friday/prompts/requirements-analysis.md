@@ -4,6 +4,8 @@
 **When to use:** After user has provided initial requirements  
 **Purpose:** Analyze, clarify, and document complete requirements
 
+**Compatibility Note:** This prompt supports the legacy phase flow. The canonical workflow is artifact-first and may begin from imported inputs.
+
 ---
 
 ## Prompt
@@ -59,7 +61,7 @@ Ask the user the following questions:
 ```
 
 ### Rules
-- Do NOT design architecture yet (that's Phase 3).
+- Do NOT design architecture yet (that's the architecture workflow module).
 - Do NOT write any code.
 - If requirements are clear enough, inform the user and prepare to proceed to Architecture Design.
 - If requirements are unclear, list specific questions and ask the user to clarify.

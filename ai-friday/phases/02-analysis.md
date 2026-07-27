@@ -4,6 +4,8 @@
 **Duration Estimate:** 10–20 minutes  
 **Entry Criteria:** Phase 1 (Requirements Gathering) complete
 
+**Compatibility Note:** This legacy phase maps to `/aifriday analyze` and the `analysis` workflow module. The canonical model reads artifacts first and may skip directly here from imported requirements.
+
 ---
 
 ## Objective
@@ -92,3 +94,5 @@ Analyze the gathered requirements to identify gaps, ambiguities, implicit requir
 ## Prompt Reference
 
 Load: `prompts/architecture-generation.md` after this phase is complete.
+
+Canonical command: `/aifriday analyze`

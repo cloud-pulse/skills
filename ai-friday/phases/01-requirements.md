@@ -4,6 +4,8 @@
 **Duration Estimate:** 15–30 minutes  
 **Entry Criteria:** User has initiated a new project session
 
+**Compatibility Note:** This legacy phase maps to `/aifriday requirements` and the `requirements` workflow module. The canonical operating model is artifact-first and may begin from imported project files instead of a fresh session.
+
 ---
 
 ## Objective
@@ -92,3 +94,5 @@ A structured requirements document containing:
 ## Prompt Reference
 
 Load: `prompts/requirements-analysis.md` after this phase is complete.
+
+Canonical command: `/aifriday requirements`

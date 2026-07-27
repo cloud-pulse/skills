@@ -4,6 +4,8 @@
 **When to use:** After review is passed  
 **Purpose:** Generate complete project documentation
 
+**Compatibility Note:** This prompt supports the legacy phase flow. The canonical workflow is artifact-first and documentation should reflect current artifact versions.
+
 ---
 
 ## Prompt

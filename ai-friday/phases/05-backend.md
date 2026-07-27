@@ -4,6 +4,8 @@
 **Duration Estimate:** 30–60 minutes  
 **Entry Criteria:** Phase 4 (Implementation Plan) approved
 
+**Compatibility Note:** This legacy phase maps to `/aifriday backend` and the `backend` workflow module. Backend work now consumes approved artifacts and produces versioned outputs in `.ai-friday/`.
+
 ---
 
 ## Objective
@@ -152,3 +154,5 @@ class AIService:
 ## Prompt Reference
 
 Load: `prompts/code-generation.md` for this phase.
+
+Canonical command: `/aifriday backend`

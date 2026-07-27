@@ -4,6 +4,8 @@
 **Duration Estimate:** 15–30 minutes  
 **Entry Criteria:** Phase 6 (Frontend Generation) complete and approved
 
+**Compatibility Note:** This legacy phase maps to `/aifriday review` and the `review` workflow module. Review results should be recorded as versioned artifacts and evaluated against the schema-backed checklist.
+
 ---
 
 ## Objective
@@ -119,3 +121,5 @@ Perform a systematic review of all generated code, architecture, and documentati
 
 Load: `prompts/review-prompt.md` for this phase.  
 Load: `standards/review-checklist.md` for the checklist.
+
+Canonical command: `/aifriday review`
