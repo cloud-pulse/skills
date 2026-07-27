@@ -1,7 +1,7 @@
 # Naming Conventions
 
-**Version:** 1.0.0  
-**Audience:** All generated code and documentation  
+**Version:** 2.0.0  
+**Audience:** All generated code, documentation, and workflow artifacts  
 **Enforcement:** Review Phase (Phase 7)
 
 ---
@@ -37,6 +37,8 @@
 - React component files use **PascalCase** (matches component name)
 - Test files mirror source file name with `.test` or `.spec` suffix
 - Index files should be avoided (prefer explicit names)
+- Approved artifacts use version suffixes: `.v1.md`, `.v2.md`, etc.
+- Canonical project state files use fixed names inside `.ai-friday/`
 
 ### 3.2 By Language
 
@@ -48,6 +50,7 @@
 | CSS/SCSS modules | kebab-case | `user-card.module.css` |
 | Configuration | kebab-case | `vite.config.ts`, `docker-compose.yml` |
 | Documentation | kebab-case | `architecture.md`, `api-docs.md` |
+| Artifact versions | kebab-case with version suffix | `requirements.v1.md`, `architecture.v2.md` |
 
 ### 3.3 Special Files
 
@@ -174,6 +177,7 @@ interface user_profile {
 | Changelog | `CHANGELOG.md` | Version history |
 | Contributing | `CONTRIBUTING.md` | Contribution guide |
 | License | `LICENSE` | License information |
+| Project state | `project.json`, `status.json`, `changelog.md` | Artifact-first workflow state |
 
 ---
 

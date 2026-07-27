@@ -1,7 +1,7 @@
 # Coding Standards
 
-**Version:** 1.0.0  
-**Audience:** All generated code  
+**Version:** 2.0.0  
+**Audience:** All generated code and workflow artifacts  
 **Enforcement:** Review Phase (Phase 7)
 
 ---
@@ -12,6 +12,8 @@
 - **Consistency.** Follow the established patterns in the project.
 - **Simplicity.** Prefer simple solutions over complex abstractions.
 - **Explicitness.** Be explicit about intent. Avoid magic.
+- **Artifact Awareness.** Generated deliverables must carry metadata and version history.
+- **Determinism.** Same inputs and approvals should produce the same next step.
 
 ---
 
@@ -50,6 +52,13 @@
 - Use custom exception types for domain errors
 - Fail fast on configuration errors
 - Graceful degradation for non-critical failures
+
+### 2.5 Artifact Output Standards
+
+- Version every generated artifact
+- Include a metadata block when the artifact is approval-gated
+- Do not overwrite approved artifacts; create a new version instead
+- Update the changelog when an artifact version changes
 
 ---
 
@@ -228,4 +237,13 @@ async def create_user(user: UserCreate, db: Session = Depends(get_db)):
 - Provide default values where safe
 - Fail fast on missing required configuration
 - Never commit `.env` files to version control
+
+---
+
+## 8. Workflow Artifact Standards
+
+- Commands should be independent and artifact-driven
+- Commands should declare inputs, outputs, and dependencies explicitly
+- All command outputs should be structured and resumable
+- The `.ai-friday/` directory is the source of truth for project state
 

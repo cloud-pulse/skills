@@ -1,7 +1,7 @@
 # Security Standards
 
-**Version:** 1.0.0  
-**Audience:** All generated code  
+**Version:** 2.0.0  
+**Audience:** All generated code and workflow artifacts  
 **Enforcement:** Review Phase (Phase 7)
 
 ---
@@ -13,6 +13,7 @@
 - **Fail Secure.** Default to denial, not allowance.
 - **Never Trust User Input.** Validate, sanitize, and escape.
 - **Secrets Never in Code.** Environment variables only.
+- **Artifact Integrity.** Approved artifacts must not be overwritten.
 
 ---
 
@@ -158,6 +159,12 @@ SECRET_KEY=your-secret-key-here
 - Provide `.env.example` with placeholder values
 - Never commit real secrets
 - Rotate keys regularly
+
+### 6.3 Artifact State Security
+
+- Treat `.ai-friday/project.json` and `.ai-friday/status.json` as authoritative state files
+- Avoid manual edits that bypass version tracking or approval metadata
+- Preserve artifact history in `.ai-friday/changelog.md`
 
 ---
 

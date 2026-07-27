@@ -1,7 +1,7 @@
 # Environment Variable Guide
 
 **Purpose:** Comprehensive guide for environment variable configuration  
-**Version:** 1.0.0
+**Version:** 2.0.0
 
 ---
 
@@ -12,6 +12,8 @@ All configuration for AI-Friday generated projects comes from environment variab
 - **Security:** Secrets are never committed to version control
 - **Portability:** Same codebase works in dev, staging, and production
 - **Flexibility:** Configuration changes without code changes
+
+The framework also uses project-local artifact state in `.ai-friday/` for phase detection, approvals, and versioning.
 
 ---
 
@@ -26,6 +28,16 @@ All configuration for AI-Friday generated projects comes from environment variab
 | `BASE_URL` | API base URL | `https://api.openai.com/v1` |
 | `EMBEDDING_MODEL` | Embedding model name | `text-embedding-3-small` |
 | `SECRET_KEY` | JWT signing secret | `your-256-bit-secret` |
+
+### Framework State Artifacts
+
+These are not environment variables, but they are required for the operating model:
+
+| Artifact | Purpose |
+|----------|---------|
+| `.ai-friday/project.json` | Project metadata and current state |
+| `.ai-friday/status.json` | Current phase, next command, and approval status |
+| `.ai-friday/changelog.md` | Versioned history of artifact changes |
 
 ### Frontend
 
@@ -121,6 +133,10 @@ uvicorn app.main:app --reload
 # pydantic_settings.sources.SettingsError: ... field required
 ```
 
+### 4. Artifact Validation
+
+The assistant should also verify that `.ai-friday/` exists and contains versioned artifacts before resuming or continuing work.
+
 ---
 
 ## Security Rules
@@ -141,5 +157,6 @@ uvicorn app.main:app --reload
 4. **Log configuration warnings** for missing optional variables
 5. **Type all configuration** — use Pydantic models for backend
 6. **Document each variable** — description, type, default, example
+7. **Treat `.ai-friday/` as the source of truth** for workflow state and approvals
 
 

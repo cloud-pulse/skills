@@ -1,14 +1,14 @@
 # Review Checklist
 
-**Version:** 1.0.0  
-**Purpose:** Pre-submission quality verification checklist  
+**Version:** 2.0.0  
+**Purpose:** Pre-submission quality verification checklist for code and artifact workflows  
 **Used In:** Review Phase (Phase 7)
 
 ---
 
 ## Instructions
 
-Every item must be checked before proceeding past the Review Phase. If any item fails, the architecture phase must be revisited.
+Every item must be checked before proceeding past the Review Phase. If any item fails, the appropriate workflow module must be revisited.
 
 - Mark `[x]` for passed items
 - Mark `[ ]` for failed items
@@ -23,6 +23,8 @@ Every item must be checked before proceeding past the Review Phase. If any item 
 - [ ] Feature-based organization for scales > 10 files
 - [ ] Layer-based organization for scales < 10 files
 - [ ] No files in the root directory (except config files)
+- [ ] `.ai-friday/` exists and contains versioned artifacts
+- [ ] Commands / workflows / schemas directories exist in the framework repository
 
 ## 2. Clean Architecture
 
@@ -54,6 +56,7 @@ Every item must be checked before proceeding past the Review Phase. If any item 
 - [ ] Configuration is validated at startup
 - [ ] Default values provided where safe
 - [ ] Configuration is typed (Pydantic models or TypeScript interfaces)
+- [ ] Artifact state files (`project.json`, `status.json`, `changelog.md`) are present and current
 
 ## 6. Error Handling
 
@@ -100,6 +103,7 @@ Every item must be checked before proceeding past the Review Phase. If any item 
 - [ ] Configuration is centralized
 - [ ] Dependencies are explicit (not global/ambient)
 - [ ] Public API is documented
+- [ ] Commands are independent and resumable from artifacts
 
 ## 11. Duplicated Code
 
@@ -115,6 +119,7 @@ Every item must be checked before proceeding past the Review Phase. If any item 
 - [ ] `.env` is in `.gitignore`
 - [ ] Validation exists for required vars
 - [ ] Sensible defaults for optional vars
+- [ ] Artifact state is documented as separate from environment variables
 
 ## 13. Coding Standards
 
@@ -138,6 +143,7 @@ Every item must be checked before proceeding past the Review Phase. If any item 
 - [ ] AI service is injected via dependency injection
 - [ ] All AI calls go through the single AI service
 - [ ] Environment variables are used (not hardcoded)
+- [ ] AI layer behavior matches the artifact-first command model
 
 ---
 

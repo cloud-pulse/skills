@@ -1,5 +1,7 @@
 # AI-Friday AI Layer Configuration
-# Version: 1.0.0
+# Version: 2.0.0
+
+# This configuration describes the artifact-first operating model.
 
 # ============================================
 # AI Service Configuration
@@ -61,8 +63,14 @@ environment:
 # Workflow Configuration
 # ============================================
 workflow:
-  strict_order: true
+  strict_order: false
+  artifact_first: true
+  source_of_truth: .ai-friday
   approval_gates:
+    - phase: requirements
+      required: true
+      message: "Do you approve these requirements?"
+
     - phase: architecture
       required: true
       message: "Do you approve this architecture?"
@@ -71,45 +79,77 @@ workflow:
       required: true
       message: "Do you approve this implementation plan?"
 
+    - phase: api_design
+      required: true
+      message: "Do you approve this API design?"
+
+    - phase: database_design
+      required: true
+      message: "Do you approve this database design?"
+
+    - phase: security_review
+      required: true
+      message: "Do you approve this security review?"
+
+    - phase: deployment_plan
+      required: true
+      message: "Do you approve this deployment plan?"
+
   phases:
-    requirements_gathering:
+    intake:
       order: 1
       approval_required: false
 
-    requirements_analysis:
+    normalization:
       order: 2
       approval_required: false
 
-    architecture_design:
+    requirements:
       order: 3
       approval_required: true
 
-    implementation_planning:
+    analysis:
       order: 4
+      approval_required: false
+
+    architecture:
+      order: 5
       approval_required: true
 
-    backend_generation:
-      order: 5
-      approval_required: false
-
-    frontend_generation:
+    implementation_plan:
       order: 6
-      approval_required: false
+      approval_required: true
 
-    review:
+    backend:
       order: 7
       approval_required: false
 
-    documentation:
+    frontend:
       order: 8
       approval_required: false
 
-    presentation:
+    review:
       order: 9
       approval_required: false
 
-    completion:
+    documentation:
       order: 10
+      approval_required: false
+
+    presentation:
+      order: 11
+      approval_required: false
+
+    export:
+      order: 12
+      approval_required: false
+
+    resume:
+      order: 13
+      approval_required: false
+
+    completion:
+      order: 14
       approval_required: false
 
 # ============================================
@@ -126,6 +166,10 @@ ui:
   build_tool: vite
   responsive: mobile-first
   accessibility: required
+  preferred_components:
+    - shadcn/ui
+    - radix-ui
+    - tailwindcss
 
 # ============================================
 # Coding Standards Enforcement
@@ -165,3 +209,25 @@ conversation:
     I am AI-Friday, an engineering assistant focused on software development.
     I cannot answer questions unrelated to the current project.
     Please provide a software engineering requirement or question.
+
+# ============================================
+# Command Layer
+# ============================================
+commands:
+  canonical:
+    - /aifriday init
+    - /aifriday import
+    - /aifriday analyze
+    - /aifriday status
+    - /aifriday requirements
+    - /aifriday architecture
+    - /aifriday review architecture
+    - /aifriday approve architecture
+    - /aifriday implementation
+    - /aifriday backend
+    - /aifriday frontend
+    - /aifriday review
+    - /aifriday docs
+    - /aifriday presentation
+    - /aifriday export
+    - /aifriday resume
