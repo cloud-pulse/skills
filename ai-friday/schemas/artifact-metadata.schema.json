@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-friday.local/schemas/artifact-metadata.schema.json",
+  "title": "ArtifactMetadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["artifact", "version", "status", "created_by", "created_at"],
+  "properties": {
+    "artifact": { "type": "string" },
+    "version": { "type": "integer", "minimum": 1 },
+    "status": { "type": "string", "enum": ["draft", "review", "approved", "archived"] },
+    "created_by": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "depends_on": { "type": "array", "items": { "type": "string" } },
+    "supersedes": { "type": "array", "items": { "type": "string" } },
+    "git_commit": { "type": ["string", "null"] },
+    "approved_by": { "type": ["string", "null"] },
+    "approval_date": { "type": ["string", "null"], "format": "date-time" }
+  }
+}

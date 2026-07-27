@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-friday.local/schemas/handoff.schema.json",
+  "title": "Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project_summary", "current_phase", "next_objective", "copy_paste_prompt"],
+  "properties": {
+    "project_summary": { "type": "string" },
+    "current_phase": { "type": "string" },
+    "completed_phases": { "type": "array", "items": { "type": "string" } },
+    "pending_phases": { "type": "array", "items": { "type": "string" } },
+    "approved_artifacts": { "type": "array", "items": { "type": "string" } },
+    "current_versions": { "type": "array", "items": { "type": "string" } },
+    "technology_stack": { "type": "array", "items": { "type": "string" } },
+    "folder_structure": { "type": "array", "items": { "type": "string" } },
+    "open_questions": { "type": "array", "items": { "type": "string" } },
+    "engineering_constraints": { "type": "array", "items": { "type": "string" } },
+    "next_objective": { "type": "string" },
+    "files_required": { "type": "array", "items": { "type": "string" } },
+    "validation_rules": { "type": "array", "items": { "type": "string" } },
+    "definition_of_done": { "type": "array", "items": { "type": "string" } },
+    "copy_paste_prompt": { "type": "string" }
+  }
+}

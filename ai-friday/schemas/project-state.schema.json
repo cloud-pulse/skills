@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-friday.local/schemas/project-state.schema.json",
+  "title": "ProjectState",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project_name", "current_phase", "artifact_root", "approved_artifacts"],
+  "properties": {
+    "project_name": { "type": "string" },
+    "current_phase": { "type": "string" },
+    "artifact_root": { "type": "string" },
+    "approved_artifacts": { "type": "array", "items": { "type": "string" } },
+    "pending_artifacts": { "type": "array", "items": { "type": "string" } },
+    "open_questions": { "type": "array", "items": { "type": "string" } },
+    "technology_stack": { "type": "array", "items": { "type": "string" } }
+  }
+}

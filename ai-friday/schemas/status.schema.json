@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-friday.local/schemas/status.schema.json",
+  "title": "Status",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "current_phase", "next_command"],
+  "properties": {
+    "summary": { "type": "string" },
+    "current_phase": { "type": "string" },
+    "next_command": { "type": "string" },
+    "approval_status": { "type": "string" },
+    "definition_of_done": { "type": "string" },
+    "risks": { "type": "array", "items": { "type": "string" } }
+  }
+}

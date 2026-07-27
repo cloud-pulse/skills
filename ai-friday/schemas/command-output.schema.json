@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-friday.local/schemas/command-output.schema.json",
+  "title": "CommandOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "detected_artifacts", "artifacts_created", "recommended_next_step", "next_command"],
+  "properties": {
+    "summary": { "type": "string" },
+    "detected_artifacts": { "type": "array", "items": { "type": "string" } },
+    "artifacts_consumed": { "type": "array", "items": { "type": "string" } },
+    "artifacts_created": { "type": "array", "items": { "type": "string" } },
+    "current_versions": { "type": "array", "items": { "type": "string" } },
+    "engineering_decisions": { "type": "array", "items": { "type": "string" } },
+    "risks": { "type": "array", "items": { "type": "string" } },
+    "open_questions": { "type": "array", "items": { "type": "string" } },
+    "approval_status": { "type": "string" },
+    "definition_of_done_status": { "type": "string" },
+    "recommended_next_step": { "type": "string" },
+    "next_command": { "type": "string" }
+  }
+}
